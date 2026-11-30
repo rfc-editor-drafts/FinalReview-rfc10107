@@ -1,16 +1,15 @@
+﻿
 
 
 
-
-Network Working Group                                         P. Hoffman
-Internet-Draft                                               1 June 2026
-Obsoletes: 7997 (if approved)                                           
-Intended status: Informational                                          
-Expires: 3 December 2026
+Editorial Stream                                              P. Hoffman
+Request for Comments: 10107                                December 2026
+Obsoletes: 7997                                                         
+Category: Informational                                                 
+ISSN: 2070-1721
 
 
                               Text in RFCs
-                        draft-rswg-rfc7997bis-11
 
 Abstract
 
@@ -22,20 +21,18 @@ Abstract
 
 Status of This Memo
 
-   This Internet-Draft is submitted in full conformance with the
-   provisions of BCP 78 and BCP 79.
+   This document is not an Internet Standards Track specification; it is
+   published for informational purposes.
 
-   Internet-Drafts are working documents of the Internet Engineering
-   Task Force (IETF).  Note that other groups may also distribute
-   working documents as Internet-Drafts.  The list of current Internet-
-   Drafts is at https://datatracker.ietf.org/drafts/current/.
+   This document is a product of the RFC Series Policy Definition
+   Process.  It represents the consensus of the RFC Series Working Group
+   approved by the RFC Series Approval Board.  Such documents are not
+   candidates for any level of Internet Standard; see Section 2 of RFC
+   7841.
 
-   Internet-Drafts are draft documents valid for a maximum of six months
-   and may be updated, replaced, or obsoleted by other documents at any
-   time.  It is inappropriate to use Internet-Drafts as reference
-   material or to cite them other than as "work in progress."
-
-   This Internet-Draft will expire on 3 December 2026.
+   Information about the current status of this document, any errata,
+   and how to provide feedback on it may be obtained at
+   https://www.rfc-editor.org/info/rfc10107.
 
 Copyright Notice
 
@@ -43,45 +40,36 @@ Copyright Notice
    document authors.  All rights reserved.
 
    This document is subject to BCP 78 and the IETF Trust's Legal
-   Provisions Relating to IETF Documents (https://trustee.ietf.org/
-   license-info) in effect on the date of publication of this document.
-   Please review these documents carefully, as they describe your rights
-   and restrictions with respect to this document.
-
-
-
-
-
-
-Hoffman                  Expires 3 December 2026                [Page 1]
-
-Internet-Draft                Text in RFCs                     June 2026
-
+   Provisions Relating to IETF Documents
+   (https://trustee.ietf.org/license-info) in effect on the date of
+   publication of this document.  Please review these documents
+   carefully, as they describe your rights and restrictions with respect
+   to this document.
 
 Table of Contents
 
-   1.  Introduction  . . . . . . . . . . . . . . . . . . . . . . . .   2
-     1.1.  Terminology . . . . . . . . . . . . . . . . . . . . . . .   2
-   2.  Basic Requirements for Text in RFCs . . . . . . . . . . . . .   3
-   3.  Policy for Text in RFCs . . . . . . . . . . . . . . . . . . .   3
-     3.1.  Names . . . . . . . . . . . . . . . . . . . . . . . . . .   4
-     3.2.  Examples  . . . . . . . . . . . . . . . . . . . . . . . .   4
-   4.  RFC Publication Language  . . . . . . . . . . . . . . . . . .   5
-   5.  RFC Publication Encoding  . . . . . . . . . . . . . . . . . .   5
-   6.  IANA Considerations . . . . . . . . . . . . . . . . . . . . .   5
-   7.  Security Considerations . . . . . . . . . . . . . . . . . . .   5
-   8.  References  . . . . . . . . . . . . . . . . . . . . . . . . .   5
-     8.1.  Normative References  . . . . . . . . . . . . . . . . . .   5
-     8.2.  Informative References  . . . . . . . . . . . . . . . . .   6
-   Appendix A.  Acknowledgements . . . . . . . . . . . . . . . . . .   6
-   Author's Address  . . . . . . . . . . . . . . . . . . . . . . . .   6
+   1.  Introduction
+     1.1.  Terminology
+   2.  Basic Requirements for Text in RFCs
+   3.  Policy for Text in RFCs
+     3.1.  Names
+     3.2.  Examples
+   4.  RFC Publication Language
+   5.  RFC Publication Encoding
+   6.  IANA Considerations
+   7.  Security Considerations
+   8.  References
+     8.1.  Normative References
+     8.2.  Informative References
+   Acknowledgements
+   Author's Address
 
 1.  Introduction
 
    The early policy for the RFC Series was that RFCs could only contain
    characters from the ASCII character set.  Later policies, from
    [RFC7997], allowed more characters, set the language of the RFC
-   Series to be English, and set the encoding for RFCs of UTF-8.  In the
+   Series to be English, and set the encoding for RFCs to UTF-8.  In the
    time since [RFC7997] was published, the IETF community has had much
    more experience of using non-ASCII characters in RFCs.
 
@@ -89,7 +77,7 @@ Table of Contents
    changes to the policies in [RFC7997] based on the positive experience
    since its publication.
 
-   The RFC Publication Center (RPC) is responsible for implementing the
+   The RFC Production Center (RPC) is responsible for implementing the
    policies in this document, as described in [RFC9720].  The RPC style
    guides may define which characters authors may use and how they are
    used.
@@ -97,7 +85,7 @@ Table of Contents
 1.1.  Terminology
 
    The term "non-ASCII characters" means characters outside the set that
-   was defined in ASCII.  ASCII is described in [RFC20].
+   was defined in ASCII.  ASCII is described in [RFC0020].
 
    The term "Unicode characters" means characters defined in
    [UnicodeLatest].
@@ -105,14 +93,6 @@ Table of Contents
    "U+ notation" means using the characters "U+" and a hexadecimal
    number to represent a Unicode code point.  See [BCP137] for more on
    U+ notation.
-
-
-
-
-Hoffman                  Expires 3 December 2026                [Page 2]
-
-Internet-Draft                Text in RFCs                     June 2026
-
 
    More terminology about characters and encoding formats can be found
    in [RFC6365].
@@ -159,16 +139,6 @@ Internet-Draft                Text in RFCs                     June 2026
    pros and cons of different options for identifying Unicode characters
    and may help authors decide how to represent the non-ASCII characters
    in their documents.
-
-
-
-
-
-
-Hoffman                  Expires 3 December 2026                [Page 3]
-
-Internet-Draft                Text in RFCs                     June 2026
-
 
    Note that this policy only applies to normative or descriptive text;
    text such as names does not need character description.  Further,
@@ -218,14 +188,6 @@ Internet-Draft                Text in RFCs                     June 2026
    RFCs may be viewed using only black and white or grayscale,
    particularly when printed.  Because of this, examples should
    generally use characters that do not specify a color.  However, some
-
-
-
-Hoffman                  Expires 3 December 2026                [Page 4]
-
-Internet-Draft                Text in RFCs                     June 2026
-
-
    examples might require text with color due to the nature of the
    examples.  If so, those examples need to also include U+ notation.
    For example, "A color display should be able to differentiate 🔴
@@ -242,7 +204,7 @@ Internet-Draft                Text in RFCs                     June 2026
 
 6.  IANA Considerations
 
-   This document contains no IANA considerations.
+   This document has no IANA actions.
 
 7.  Security Considerations
 
@@ -263,57 +225,49 @@ Internet-Draft                Text in RFCs                     June 2026
 
    [RFC7997]  Flanagan, H., Ed., "The Use of Non-ASCII Characters in
               RFCs", RFC 7997, DOI 10.17487/RFC7997, December 2016,
-              <https://www.rfc-editor.org/rfc/rfc7997>.
+              <https://www.rfc-editor.org/info/rfc7997>.
 
    [RFC9720]  Hoffman, P. and H. Flanagan, "RFC Formats and Versions",
               RFC 9720, DOI 10.17487/RFC9720, January 2025,
-              <https://www.rfc-editor.org/rfc/rfc9720>.
+              <https://www.rfc-editor.org/info/rfc9720>.
 
    [STD63]    Internet Standard 63,
               <https://www.rfc-editor.org/info/std63>.
               At the time of writing, this STD comprises the following:
-
-
-
-
-
-Hoffman                  Expires 3 December 2026                [Page 5]
-
-Internet-Draft                Text in RFCs                     June 2026
-
 
               Yergeau, F., "UTF-8, a transformation format of ISO
               10646", STD 63, RFC 3629, DOI 10.17487/RFC3629, November
               2003, <https://www.rfc-editor.org/info/rfc3629>.
 
    [UnicodeLatest]
-              The Unicode Consortium, "The Unicode Standard", n.d.,
+              The Unicode Consortium, "The Unicode Standard",
               <http://www.unicode.org/versions/latest/>.
 
 8.2.  Informative References
 
-   [RFC20]    Cerf, V., "ASCII format for network interchange", STD 80,
-              RFC 20, DOI 10.17487/RFC0020, October 1969,
-              <https://www.rfc-editor.org/rfc/rfc20>.
+   [RFC0020]  Cerf, V., "ASCII format for network interchange", STD 80,
+              RFC 20, DOI 10.17487/RFC20, October 1969,
+              <https://www.rfc-editor.org/info/rfc20>.
 
    [RFC6365]  Hoffman, P. and J. Klensin, "Terminology Used in
               Internationalization in the IETF", BCP 166, RFC 6365,
               DOI 10.17487/RFC6365, September 2011,
-              <https://www.rfc-editor.org/rfc/rfc6365>.
+              <https://www.rfc-editor.org/info/rfc6365>.
 
    [RFC7994]  Flanagan, H., "Requirements for Plain-Text RFCs",
               RFC 7994, DOI 10.17487/RFC7994, December 2016,
-              <https://www.rfc-editor.org/rfc/rfc7994>.
+              <https://www.rfc-editor.org/info/rfc7994>.
 
-Appendix A.  Acknowledgements
+Acknowledgements
 
-   This document is based on [RFC7997] which was authored by Heather
+   This document is based on [RFC7997], which was authored by Heather
    Flanagan.
 
    The acknowledgements from [RFC7997] are to the members of the IAB
-   i18n program, to the RFC Format Design Team: Nevil Brownlee, Tony
-   Hansen, Joe Hildebrand, Paul Hoffman, Ted Lemon, Julian Reschke, Adam
-   Roach, Alice Russo, Robert Sparks, and Dave Thaler.
+   i18n program as well as to the RFC Format Design Team: Nevil
+   Brownlee, Tony Hansen, Joe Hildebrand, Paul Hoffman, Ted Lemon,
+   Julian Reschke, Adam Roach, Alice Russo, Robert Sparks, and Dave
+   Thaler.
 
    Writing this document was greatly helped by contributions from the
    RFC Series Working Group (RSWG), including: Brian Carpenter, Carsten
@@ -324,13 +278,3 @@ Author's Address
 
    Paul Hoffman
    Email: paul.hoffman@icann.org
-
-
-
-
-
-
-
-
-
-Hoffman                  Expires 3 December 2026                [Page 6]
